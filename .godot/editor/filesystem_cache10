@@ -1,0 +1,17 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1780251794
+icon.svg::CompressedTexture2D::5578948974376986283::1780244190::1780251452::1::::<><><>0<>0<>39a6f0d1125e8ba34f04fa9f16a802e8<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+idea.md::TextFile::-1::1780244190::0::1::::<><><>0<>0<><>::
+readme.md::TextFile::-1::1780244190::0::1::::<><><>0<>0<><>::
+resources.md::TextFile::-1::1780244190::0::1::::<><><>0<>0<><>::
+::res://assets/::1780251452
+ben_photo.png::CompressedTexture2D::7030733921635806296::1780244190::1780251452::1::::<><><>0<>0<>445103ef0106628a0f9e69ed145e4a84<>res://.godot/imported/ben_photo.png-85455b97a922158c11efc1f96e2285c5.ctex::
+music_theme.wav::AudioStreamWAV::7699363655012026413::1780244190::1780251452::1::::<><><>0<>0<>96bd881a3c7110288b3e6700e5c0bf41<>res://.godot/imported/music_theme.wav-da5d501949c2fe467e137f85c16607e9.sample::
+::res://scenes/::1780251426
+Main.tscn::PackedScene::-1::1780244190::0::1::::<><><>0<>0<><>::res://scripts/Main.gd
+::res://scripts/::1780251452
+Enemy.gd::GDScript::5902685501926812993::1780244190::0::1::::Enemy<>Node2D<><>0<>0<><>::
+Hero.gd::GDScript::655967187453059047::1780244190::0::1::::Hero<>Node2D<><>0<>0<><>::
+Main.gd::GDScript::3188906669916695471::1780244190::0::1::::<>Node2D<><>0<>0<><>::
+Projectile.gd::GDScript::1284903944350534905::1780244190::0::1::::Projectile<>Node2D<><>0<>0<><>::
+Tower.gd::GDScript::3765014968396814333::1780244190::0::1::::Tower<>Node2D<><>0<>0<><>::
